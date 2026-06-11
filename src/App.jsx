@@ -12,6 +12,7 @@ function App() {
   
   async function handleSearch(city) {
     try{
+    setIsError(false)
     setIsLoading(true)
     const apiKey = import.meta.env.VITE_WEATHER_API_KEY
     const response = await fetch(`http://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=1&appid=${apiKey}`)
@@ -25,6 +26,7 @@ function App() {
     }
     catch{
       setIsError(true)
+      setIsLoading(false)
     }
   }
 
@@ -37,9 +39,10 @@ function App() {
       <h1>Weather App</h1>
       <SearchBar onSearch={handleSearch} />
       {selectedDay.main ? <CurrentWeather selectedDay={selectedDay} /> : null}
-      <Forecast weatherData={weatherdata}
-                onSelectDay={handleSelectDay}
-      />
+      {weatherdata.length > 0 && <Forecast weatherData={weatherdata}
+                                           onSelectDay={handleSelectDay}/>}
+      {isLoading && <p className="loading-msg">Loading...</p>}
+      {isError && <p className="error-msg">Something went wrong, please try again</p>}
     </div>
   )
 }
