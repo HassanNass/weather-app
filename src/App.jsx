@@ -2,6 +2,7 @@ import "./App.css"
 import SearchBar from "./SearchBar.jsx"
 import { useState } from "react"
 import CurrentWeather from "./CurrentWeather.jsx"
+import Forecast from "./Forecast.jsx"
 
 function App() {
   const [weatherdata, setWeatherData] = useState([])
@@ -27,11 +28,18 @@ function App() {
     }
   }
 
+  function handleSelectDay(day) {
+    setSelectedDay(day)
+  }
+
   return (
     <div className="container">
       <h1>Weather App</h1>
       <SearchBar onSearch={handleSearch} />
       {selectedDay.main ? <CurrentWeather selectedDay={selectedDay} /> : null}
+      <Forecast weatherData={weatherdata}
+                onSelectDay={handleSelectDay}
+      />
     </div>
   )
 }
