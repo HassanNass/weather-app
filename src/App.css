@@ -1,0 +1,133 @@
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+}
+
+.container h1 {
+	text-align: center;
+	color: white;
+	margin-bottom: 2rem;
+	font-size: 3rem;
+}
+
+/* Search Bar */
+
+.search-container {
+	display: flex;
+	justify-content: center;
+	gap: 1rem;
+	margin-bottom: 2rem;
+}
+
+.search-container input {
+	width: 300px;
+	padding: 0.8rem 1rem;
+	border: none;
+	border-radius: 10px;
+	font-size: 1rem;
+	outline: none;
+}
+
+.btn-search {
+	border: none;
+	background-color: #2563eb;
+	color: white;
+	padding: 0.8rem 1.5rem;
+	border-radius: 10px;
+	cursor: pointer;
+	font-size: 1rem;
+	transition: 0.3s;
+}
+
+.btn-search:hover {
+	background-color: #1d4ed8;
+}
+
+/* Current Weather */
+
+.curr-weather-card {
+	background: white;
+	border-radius: 20px;
+	padding: 2rem;
+	text-align: center;
+	max-width: 500px;
+	margin: 0 auto 2rem;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.curr-weather-card h2 {
+	color: #555;
+	margin-bottom: 1rem;
+}
+
+.curr-weather-card h1 {
+	font-size: 4rem;
+	color: #2563eb;
+	margin-bottom: 1rem;
+}
+
+.curr-weather-card > p {
+	text-transform: capitalize;
+	font-size: 1.2rem;
+	color: #444;
+	margin-bottom: 1.5rem;
+}
+
+.curr-weather-details {
+	display: flex;
+	justify-content: space-around;
+	gap: 1rem;
+}
+
+/* Forecast */
+
+.forecast {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 1rem;
+}
+
+.forecast-card {
+	background: white;
+	padding: 1.2rem;
+	border-radius: 15px;
+	text-align: center;
+	cursor: pointer;
+	transition: 0.3s;
+	box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.forecast-card h3 {
+	margin-bottom: 0.8rem;
+	color: #333;
+}
+
+.forecast-card p:first-of-type {
+	font-size: 1.5rem;
+	font-weight: bold;
+	color: #3563eb;
+	margin-bottom: 0.5rem;
+}
+
+.forecast-card p:last-of-type {
+	text-transform: capitalize;
+	color: #666;
+}
+
+/* Messages */
+
+.loading-msg, .error-msg {
+	text-align: center;
+	margin-top: 1rem;
+	color: white;
+	font-weight: bold;
+}
+
+.error-msg {
+	color: #ffe4e6;
+}
