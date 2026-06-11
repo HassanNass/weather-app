@@ -2,7 +2,7 @@
 function CurrentWeather({ selectedDay }) {
 	return(
 		<div className="curr-weather-card">
-			<h2>{selectedDay.dt_txt}</h2>
+			<h2>{new Date(selectedDay.dt_txt).toLocaleDateString('en-US', { weekday: 'long', month: 'short', day: 'numeric' })}</h2>
 			<h1>{(selectedDay.main.temp - 273.15).toFixed(1)}°C</h1>
 			<p>{selectedDay.weather[0].description}</p>
 			<div className="curr-weather-details">
