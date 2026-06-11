@@ -1,6 +1,7 @@
 import "./App.css"
 import SearchBar from "./SearchBar.jsx"
 import { useState } from "react"
+import CurrentWeather from "./CurrentWeather.jsx"
 
 function App() {
   const [weatherdata, setWeatherData] = useState([])
@@ -30,6 +31,7 @@ function App() {
     <div className="container">
       <h1>Weather App</h1>
       <SearchBar onSearch={handleSearch} />
+      {selectedDay.main ? <CurrentWeather selectedDay={selectedDay} /> : null}
     </div>
   )
 }
