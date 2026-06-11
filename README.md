@@ -1,16 +1,49 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Weather App that allows users to search for a city and view its weather forecast. The application retrieves weather data from the OpenWeather API and displays the current weather conditions along with a multi-day forecast. Users can select a forecast day to view detailed weather information for that specific date.
 
-Currently, two official plugins are available:
+## What I Learned
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Through this project, I gained practical experience working with external APIs in React and handling asynchronous data fetching using the Fetch API. I strengthened my understanding of state management with the useState hook and learned how to manage loading and error states to improve the user experience. Additionally, I practiced component communication through props and worked with dynamic rendering based on API responses.
 
-## React Compiler
+* Fetching data from external APIs
+* Working with asynchronous JavaScript using async/await
+* Managing application state with useState
+* Handling loading and error states
+* Passing data and functions through props
+* Rendering dynamic lists using .map()
+* Conditional rendering in React
+* Converting and formatting data for display
+* Structuring a React application using reusable components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Prerequisites
 
-## Expanding the ESLint configuration
+* Node.js (version 18 or later recommended)
+* npm (included with Node.js)
+* A free OpenWeatherMap API key — sign up at https://openweathermap.org
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run It Locally
+
+To run this project on your local machine:
+
+* Clone the repository:
+
+  git clone https://github.com/HassanNass/weather-app.git
+
+* Navigate to the project directory:
+
+  cd weather-app
+
+* Install dependencies:
+
+  npm install
+
+* Create a `.env` file in the project root and add your OpenWeather API key:
+
+  VITE_WEATHER_API_KEY=your_api_key_here
+
+* Start the development server:
+
+  npm run dev
+
+Open your browser and visit the URL displayed in the terminal (typically http://localhost:5173 for Vite projects).
